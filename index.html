@@ -1,99 +1,270 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Clue RC & ELKIDENELAFTER</title>
     <link rel="stylesheet" href="style.css">
-    <title>Portafolio | Armin Arevalo</title>
 </head>
+
 <body>
 
-    <!-- ================= HEADER ================= -->
-    <header>
-        <div class="logo">
-            <img src="Imagenes/Logotipo ELKD.png" alt="Logo ELKIDENELAFTER">
-        </div>
-        <nav>
-            <ul>
-                <li><a href="#sobre-mi">SOBRE MÍ</a></li>
-                <li><a href="#contacto">CONTACTO</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <!-- ================= HERO ================= -->
+    <!-- =========================
+         HERO
+    ========================= -->
     <section id="hero">
-        <h1>ELKIDENELAFTER</h1>
-        <p>Diseño Visual · Motion Graphics · Dirección Creativa</p>
+        <h1>Clue RC & ELKIDENELAFTER</h1>
+        <p>
+            Diseño Conceptual · Dirección Creativa · Color Grading · Lyrics · Títulos
+        </p>
     </section>
 
-    <!-- ================= GALERÍA ================= -->
-    <section id="visuales">
-        <h2>Mis trabajos</h2>
-        <div class="galeria">
-            <div class="item">
-                <a>
-                    <img src="Imagenes/Portadas/Tapa de discos/BV Sunshine.png" alt="Bella Vista Sunshine">
-                </a>
-            </div>
-            <div class="item">
-                <a href="visuales.html">
-                    <img src="Imagenes/Portadas/Tapa de discos/Armas Portada.png" alt="Armas">
-                </a>
-            </div>
-            <div class="item">
-                <a href="visuales.html">
-                    <img src="Imagenes/Portadas/Tapa de discos/LosTape ARC.png" alt="Lost Tape">
-                </a>
-            </div>
-            <div class="item">
-                <a href="visuales.html">
-                    <img src="Imagenes\Portadas\Tapa de discos\Portada take it easy.png" alt="Take It Easy">
-                </a>
-            </div>
-            <div class="item">
-                <a>
-                    <img src="Imagenes/Portadas/Tapa de discos/Obsession Portada.jpg" alt="Obsession">
-                </a>
-            </div>
-            <div class="item">
-                <a href="visuales.html">
-                    <img src="Imagenes/Portadas/Tapa de discos/Voyagers Larramendi Portada.png" alt="Larramendi">
-                </a>
-            </div>
-            
+    <!-- =========================
+         PORTAFOLIO
+    ========================= -->
+    <main id="portfolio">
+
+        <div class="seccion-titulo">
+            TRABAJOS
         </div>
 
-        <div class="ver-mas">
-            <a href="visuales.html" class="btn-ver-mas">VER MÁS</a>
-        </div>
-    </section>
+        <div class="carrusel-container">
 
+            <!-- FLECHA IZQUIERDA -->
+            <button
+                class="flecha"
+                type="button"
+                onclick="cambiarSlide(-1)"
+                aria-label="Proyecto anterior"
+            >
+                ←
+            </button>
 
-    <!-- ================= FOOTER / CONTACTO ================= -->
-    <footer id="contacto">
-        <div class="footer-container">
-            <div class="footer-col">
-                <h3>Social</h3>
-                <div class="social">
-                    <a href="https://www.instagram.com/eassikid97k/" target="_blank">
-                        <img src="Imagenes/svg/instagram.svg" alt="Instagram">
-                    </a>
-                    <a href="https://www.youtube.com/@PBMXLZ" target="_blank">
-                        <img src="Imagenes/svg/youtube.svg" alt="YouTube">
-                    </a>
-                    <a href="https://es.pinterest.com/eassikid/" target="_blank">
-                        <img src="Imagenes/svg/pinterest.svg" alt="Pinterest">
-                    </a>
+            <!-- PROYECTO 1 -->
+            <article class="proyecto-card activo">
+                <div class="video-box">
+                    <iframe
+                        class="mi-video"
+                        src="https://www.youtube.com/embed/2BVijXgwhwk"
+                        title="CLUE - LISTEN"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
                 </div>
-            </div>
+                <div class="proyecto-info">
+                    <h3>CLUE - LISTEN</h3>
+                    <p>Edición audiovisual</p>
+                </div>
+            </article>
+
+            <!-- PROYECTO 2 -->
+            <article class="proyecto-card">
+                <div class="video-box">
+                    <iframe
+                        class="mi-video"
+                        src="https://www.youtube.com/embed/s-P8ebLFla0"
+                        title="RUTH - FACTOS"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="proyecto-info">
+                    <h3>RUTH - FACTOS</h3>
+                    <p>Edición audiovisual</p>
+                </div>
+            </article>
+
+            <!-- PROYECTO 3 -->
+            <article class="proyecto-card">
+                <div class="video-box">
+                    <iframe
+                        class="mi-video"
+                        src="https://www.youtube.com/embed/XZXbolDMNWc"
+                        title="ABBYSMO - BARBIE SITTING"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="proyecto-info">
+                    <h3>ABBYSMO - BARBIE SITTING</h3>
+                    <p>Edición audiovisual</p>
+                </div>
+            </article>
+
+            <!-- PROYECTO 4 -->
+            <article class="proyecto-card">
+                <div class="video-box">
+                    <iframe
+                        class="mi-video"
+                        src="https://www.youtube.com/embed/N8L2WfGIKsc"
+                        title="MURI X EXXIT - CUMBIA VILLERA"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="proyecto-info">
+                    <h3>MURI X EXXIT - CUMBIA VILLERA</h3>
+                    <p>Edición audiovisual</p>
+                </div>
+            </article>
+
+            <!-- PROYECTO 5 -->
+            <article class="proyecto-card">
+                <div class="video-box">
+                    <iframe
+                        class="mi-video"
+                        src="https://www.youtube.com/embed/7lMVENkU3kM"
+                        title="ARTEMISSA FT CLUE - ARROYO CHICO"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="proyecto-info">
+                    <h3>ARTEMISSA FT CLUE - ARROYO CHICO</h3>
+                    <p>Edición audiovisual</p>
+                </div>
+            </article>
+
+            <!-- PROYECTO 6 -->
+            <article class="proyecto-card">
+                <div class="video-box">
+                    <iframe
+                        class="mi-video"
+                        src="https://www.youtube.com/embed/xCY1aNWvIVo"
+                        title="RUTH - DESPUÉS"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="proyecto-info">
+                    <h3>RUTH - DESPUÉS</h3>
+                    <p>Edición audiovisual</p>
+                </div>
+            </article>
+
+            <!-- PROYECTO 7 -->
+            <article class="proyecto-card">
+                <div class="video-box">
+                    <iframe
+                        class="mi-video"
+                        src="https://www.youtube.com/embed/nHWlMKiL2qE"
+                        title="ABYRAP FT ABBYSMO - VIVIR SIENDO SOMBRA"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="proyecto-info">
+                    <h3>ABYRAP FT ABBYSMO - VIVIR SIENDO SOMBRA</h3>
+                    <p>Edición audiovisual</p>
+                </div>
+            </article>
+
+            <!-- PROYECTO 8 -->
+            <article class="proyecto-card">
+                <div class="video-box">
+                    <iframe
+                        class="mi-video"
+                        src="https://www.youtube.com/embed/HSEROBW6kh8"
+                        title="OCHOxLGFxCLUE - VIVO EN MI"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="proyecto-info">
+                    <h3>OCHOxLGFxCLUE - VIVO EN MI</h3>
+                    <p>Edición audiovisual</p>
+                </div>
+            </article>
+
+            <!-- PROYECTO 9 -->
+            <article class="proyecto-card">
+                <div class="video-box">
+                    <iframe
+                        class="mi-video"
+                        src="https://www.youtube.com/embed/ujVNDAHG8-g"
+                        title="RAPENCITA - TUMBAO"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="proyecto-info">
+                    <h3>RAPENCITA - TUMBAO</h3>
+                    <p>Edición audiovisual</p>
+                </div>
+            </article>
+
+            <!-- FLECHA DERECHA -->
+            <button
+                class="flecha"
+                type="button"
+                onclick="cambiarSlide(1)"
+                aria-label="Proyecto siguiente"
+            >
+                →
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+    <footer>
+        <div class="footer-container">
+
+            <!-- CONTACTO -->
             <div class="footer-col">
-                <h3>Contacto</h3>
-                <p>arminjesusarevalo@gmail.com</p>
-                <p>@eassikid97k</p>
+                <h3>CONTACTO</h3>
+                <a href="mailto:ClueRcElkd@gmail.com">
+                    ClueRcElkd@gmail.com
+                </a>
             </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+            <p>© 2026 Clue RC & ELKIDENELAFTER</p>
         </div>
     </footer>
 
+    <!-- =========================
+         JAVASCRIPT CARRUSEL
+    ========================= -->
+    <script>
+        let indiceActual = 0;
+        const proyectos = document.querySelectorAll(".proyecto-card");
+
+        function cambiarSlide(direccion) {
+            proyectos[indiceActual].classList.remove("activo");
+
+            indiceActual += direccion;
+
+            if (indiceActual >= proyectos.length) {
+                indiceActual = 0;
+            }
+
+            if (indiceActual < 0) {
+                indiceActual = proyectos.length - 1;
+            }
+
+            proyectos[indiceActual].classList.add("activo");
+        }
+    </script>
+
 </body>
+
 </html>
+
+
